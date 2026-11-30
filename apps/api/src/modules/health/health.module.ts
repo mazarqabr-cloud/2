@@ -1,3 +1,13 @@
+<<<<<<< LOCAL (Your changes)
+import { Module } from "@nestjs/common";
+import { HealthController } from "./health.controller";
+
+@Module({
+  controllers: [HealthController],
+})
+export class HealthModule {}
+
+=======
 import { Module, Controller, Get } from "@nestjs/common";
 
 @Controller("health")
@@ -12,3 +22,5 @@ export class HealthController {
   controllers: [HealthController],
 })
 export class HealthModule {}
+
+>>>>>>> REMOTE (Changes from GitHub)
